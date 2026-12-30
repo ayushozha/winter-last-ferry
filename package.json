@@ -1,0 +1,17 @@
+{
+  "name": "winter-last-ferry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Get three New Year crowds across the water before midnight. No party can be split.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/last-ferry/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/last-ferry/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py last-ferry"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
